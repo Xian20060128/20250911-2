@@ -20,5 +20,6 @@ namespace _20250911_2
         {
             InitializeComponent();
         }
+        private void Button_Click()
     }
 }
