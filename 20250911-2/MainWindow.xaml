@@ -7,10 +7,10 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        <Button x:Name="Button1" Content="OK" Margin="407,25,295,377" FontSize="20" Cursor="Hand"/>
-        <Label Content="輸入正整數" HorizontalAlignment="Left" Margin="79,22,0,0" VerticalAlignment="Top" Width="119" Height="40" FontSize="20"/>
-        <TextBox x:Name="TextBox" HorizontalAlignment="Left" Margin="246,28,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120" FontSize="20" RenderTransformOrigin="0.684,0.216"/>
-        <TextBox x:Name="TextBox2" HorizontalAlignment="Left" Margin="83,67,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="639" Height="316" Background="#FFAF5050"/>
+        <Label Content="輸入一個正整數" HorizontalAlignment="Left" Margin="91,18,0,0" VerticalAlignment="Top" Width="155" Height="40" FontSize="20" ContextMenuClosing="Label_ContextMenuClosing"/>
+        <TextBox x:Name="TextBox" HorizontalAlignment="Left" Margin="328,24,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120" FontSize="20" RenderTransformOrigin="0.684,0.216" ContextMenuClosing="TextBox_ContextMenuClosing"/>
+        <TextBox x:Name="TextBox2" HorizontalAlignment="Left" Margin="83,87,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="639" Height="296" Background="#FFAF5050" TextChanged="TextBox2_TextChanged"/>
+        <Button x:Name="Button1" Content="OK" Margin="539,21,156,369" FontSize="15" Cursor="Hand" Click="Button1_Click" RenderTransformOrigin="0.463,0.235"/>
 
     </Grid>
 </Window>
