@@ -20,29 +20,50 @@ namespace _20250911_2
         {
             InitializeComponent();
         }
-private void Button1_Click(object sender, RoutedEventArgs e)
+        private void Button1_Click(object sender, RoutedEventArgs e)
         {
+            // int n = Convert.ToInt32(T1.Text);
             int n;
-            if (!int.TryParse(TextBox.Text, out n) || n < 0)
+            List<int> prime = new List<int>();
+            if (!int.TryParse(TextBox.Text, out n) || n <= 1)
             {
-                MessageBox.Show("輸入一個正整數", "輸入錯誤");
+                MessageBox.Show("請輸入大於2的整數", "輸入錯誤");
                 return;
             }
-            //int n=Convert.ToInt32(((TextBox)sender).Text);
-            TextBox.Clear();
-            string result = " ";
-
-            for (int i = 1; i <= n; i++)
+            TextBox2.Clear();
+            string OutputText = $"小於等於{n}的質數有:";
+            for (int i = 2; i <= n; i++)
             {
-                for (int j = 1; j <= n; j++)
+                if (Iprime(i))
                 {
-
-                    result += $"{i}={j}={i*j}".PadLeft(15);
+                    prime.Add(i);
                 }
-                result += "\n";
-
             }
-            TextBox2.Text = result;
+            foreach (int p in prime)
+            {
+                OutputText += $"{p}  ";
+            }
+            TextBox2.Text = OutputText;
+        }
+
+        private bool Iprime(int p)
+        {
+            for (int i = 2; i < p; i++)
+            {
+                if (p % i == 0) return false;
+            }
+            return true;
+        }
+        private void TextBox_ContextMenuClosing(object sender, ContextMenuEventArgs e)
+        {
+        }
+        private void Label_ContextMenuClosing(object sender, ContextMenuEventArgs e)
+        {
+
+        }
+        private void TextBox2_TextChanged(object sender, TextChangedEventArgs e)
+        {
+
         }
     }
 }
