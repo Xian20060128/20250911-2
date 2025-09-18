@@ -44,20 +44,5 @@ private void Button1_Click(object sender, RoutedEventArgs e)
             }
             TextBox2.Text = result;
         }
-
-        private void TextBox_ContextMenuClosing(object sender, ContextMenuEventArgs e)
-        {
-
-        }
-
-        private void Label_ContextMenuClosing(object sender, ContextMenuEventArgs e)
-        {
-
-        }
-
-        private void TextBox2_TextChanged(object sender, TextChangedEventArgs e)
-        {
-
-        }
     }
 }
